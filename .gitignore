@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+
+# runtime artifacts of a test workspace
+_sandbox/uecheck.json
+_sandbox/mods/
+_sandbox/cache/
+_sandbox/results/
+_sandbox/shots/
+_sandbox/state.json
+_sandbox/staged.json
+_sandbox/inventory.json
+_sandbox/report.md

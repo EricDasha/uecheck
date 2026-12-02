@@ -1,0 +1,26 @@
+{
+  "_comment": "Copy to uecheck.json, or just run: python -m uecheck init",
+  "game": {
+    "name": "Deep Rock Galactic",
+    "process": "FSD-Win64-Shipping",
+    "steam_appid": 548430,
+    "branch": "experimental",
+    "exe": "F:\\SteamLibrary\\steamapps\\common\\Deep Rock Galactic\\FSD\\Binaries\\Win64\\FSD-Win64-Shipping.exe",
+    "paks_dir": "F:\\SteamLibrary\\steamapps\\common\\Deep Rock Galactic\\FSD\\Content\\Paks",
+    "crash_dir": "F:\\SteamLibrary\\steamapps\\common\\Deep Rock Galactic\\FSD\\Saved\\Crashes",
+    "launch_args": "-windowed -ResX=480 -ResY=270 -nosound",
+    "probe_prefix": "zzz_uecheck_",
+    "probe_suffix": "_P.pak"
+  },
+  "run": {
+    "alive_sec": 14,
+    "launch_timeout_sec": 75,
+    "settle_ms": 1200,
+    "group_size": 5,
+    "retries": 1,
+    "off_screen": true
+  },
+  "sources": {
+    "dir": "mods"
+  }
+}

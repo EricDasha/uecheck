@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uecheck"
+version = "0.1.0"
+description = "Find the UE4/UE5 mods that crash your game, unattended"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "EricDasha" }]
+keywords = ["unreal", "ue4", "ue5", "modding", "pak", "crash", "testing"]
+classifiers = [
+  "Environment :: Win32 (MS Windows)",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Topic :: Games/Entertainment",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.scripts]
+uecheck = "uecheck.cli:main"
+
+[tool.setuptools]
+packages = ["uecheck"]
+
+[tool.setuptools.package-data]
+uecheck = ["runner.ps1"]
