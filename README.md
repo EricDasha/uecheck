@@ -49,10 +49,23 @@ things — on our own test data a mod that crashes 100 % of the time alone passe
 No dependencies. Python 3.10+ and the PowerShell that ships with Windows 10/11.
 
 ```bat
-git clone <this repo> uecheck
+git clone https://github.com/EricDasha/uecheck.git
 cd uecheck
 python -m uecheck init
 ```
+
+If github.com is slow or blocked where you are, install through jsDelivr instead —
+same files, served from a CDN:
+
+```bat
+powershell -ExecutionPolicy Bypass -File install.ps1
+:: or, without cloning anything:
+curl -O https://cdn.jsdelivr.net/gh/EricDasha/uecheck@v1.0.1/install.ps1
+```
+
+Individual files are browsable at
+`https://cdn.jsdelivr.net/gh/EricDasha/uecheck@v1.0.1/` — e.g. the skill alone is
+`.../skill/SKILL.md`.
 
 `init` looks through your Steam libraries for a UE game (any folder with `*/Content/Paks`),
 proposes the values it found, and writes `uecheck.json`. Edit it by hand any time:
