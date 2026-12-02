@@ -1,8 +1,8 @@
 # uecheck bootstrap installer - fetches the tool through jsDelivr (works where github.com is blocked)
-# usage:  powershell -ExecutionPolicy Bypass -File install.ps1 [-Dir uecheck] [-Version v1.0.1] [-WithSkill]
+# usage:  powershell -ExecutionPolicy Bypass -File install.ps1 [-Dir uecheck] [-Version v1.0.2] [-WithSkill]
 param(
     [string]$Dir = "uecheck",
-    [string]$Version = "v1.0.1",
+    [string]$Version = "v1.0.2",
     [switch]$WithSkill
 )
 
@@ -36,7 +36,17 @@ foreach ($f in $files) {
     $dest = Join-Path $Dir $f
     $parent = Split-Path $dest -Parent
     if (-not (Test-Path $parent)) { New-Item -ItemType Directory -Path $parent -Force | Out-Null }
-    Invoke-WebRequest -Uri "$base/$f" -OutFile $dest -UseBasicParsing
+    $ok = $false
+    for ($i = 1; $i -le 4 -and -not $ok; $i++) {
+        try {
+            Invoke-WebRequest -Uri "$base/$f" -OutFile $dest -UseBasicParsing
+            $ok = $true
+        } catch {
+            # a freshly pushed tag takes a few seconds to appear on every jsDelivr edge
+            if ($i -eq 4) { throw }
+            Start-Sleep -Seconds 2
+        }
+    }
     Write-Host "  ok  $f"
 }
 

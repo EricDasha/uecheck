@@ -60,11 +60,11 @@ same files, served from a CDN:
 ```bat
 powershell -ExecutionPolicy Bypass -File install.ps1
 :: or, without cloning anything:
-curl -O https://cdn.jsdelivr.net/gh/EricDasha/uecheck@v1.0.1/install.ps1
+curl -O https://cdn.jsdelivr.net/gh/EricDasha/uecheck@v1.0.2/install.ps1
 ```
 
 Individual files are browsable at
-`https://cdn.jsdelivr.net/gh/EricDasha/uecheck@v1.0.1/` — e.g. the skill alone is
+`https://cdn.jsdelivr.net/gh/EricDasha/uecheck@v1.0.2/` — e.g. the skill alone is
 `.../skill/SKILL.md`.
 
 `init` looks through your Steam libraries for a UE game (any folder with `*/Content/Paks`),

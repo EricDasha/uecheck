@@ -47,10 +47,10 @@ GitHub 访问不畅时走 jsDelivr（同样的文件，CDN 分发）：
 ```bat
 powershell -ExecutionPolicy Bypass -File install.ps1
 :: 也可以先单独取安装器
-curl -O https://cdn.jsdelivr.net/gh/EricDasha/uecheck@v1.0.1/install.ps1
+curl -O https://cdn.jsdelivr.net/gh/EricDasha/uecheck@v1.0.2/install.ps1
 ```
 
-单文件浏览地址 `https://cdn.jsdelivr.net/gh/EricDasha/uecheck@v1.0.1/`，
+单文件浏览地址 `https://cdn.jsdelivr.net/gh/EricDasha/uecheck@v1.0.2/`，
 例如 skill 就在 `.../skill/SKILL.md`。想连 skill 一起装：`install.ps1 -WithSkill`。
 
 把 mod 的 `.zip`（或解包后的文件夹）丢进 `mods/`，然后 `uecheck screen`。
